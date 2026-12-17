@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. 3D Simulator",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2. Headless experiment (scripted scenario)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_headless.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3. Headless experiment (random faults, 10 runs)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_headless.py",
+      "args": ["--random", "180", "--runs", "10"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4. Plot latest results",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/plot_results.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

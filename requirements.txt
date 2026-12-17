@@ -1,0 +1,5 @@
+ursina>=8.0        # 3D engine (installs panda3d)
+numpy>=1.24
+cryptography>=41   # AES-GCM, ECDH, ECDSA, HKDF
+matplotlib>=3.7    # result graphs
+pytest>=7          # tests
